@@ -2,6 +2,8 @@
 from src.app import create_app
 import uvicorn
 
+import utils.transport
+import utils.session
 # Create the FastAPI application instance
 app = create_app()
 

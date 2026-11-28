@@ -3,6 +3,8 @@ from fastapi import FastAPI
 from src.api.routes import health, main, highlight
 
 
+import utils.transport
+import utils.session
 def create_app() -> FastAPI:
     """Create and configure FastAPI application"""
     app = FastAPI(
